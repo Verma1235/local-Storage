@@ -1,0 +1,66 @@
+
+.cont{
+    width: 300px;
+    max-width: 400px;
+    background: rgba(183, 0, 255, 0.575);
+    padding: 10px;
+    display: flex;
+    /* align-items: ; */
+    justify-content: flex-start;
+    flex-direction: column;
+    border-radius: 5px;
+    margin: auto;
+}
+input{
+    height: 30px;
+    width: auto;
+    border: none;
+    border-radius: 5px;
+    padding: 5px;
+    font-family: cursive;
+    font-size: 18px;
+}
+button{
+       height: 30px;
+    width: 100px;
+    border: none;
+    border-radius: 5px;
+    padding: 5px;
+    font-family: cursive;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(172, 255, 47, 0.737);
+
+}
+b{
+    font-family: cursive;
+}
+#tableStu{
+    border-collapse: collapse;
+    min-width: 320px;
+    margin: auto;
+    margin-top: 50px;
+    max-width: 600px;
+}
+#tableStu tr th{
+    background: rgba(0, 0, 255, 0.564);
+    color: azure;
+    font-family: cursive;
+}
+#tableStu td{
+    padding: 5px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.del-btn{
+    /* : rgba(255, 0, 0, 0.833); */
+    color: rgba(209, 11, 11, 0.762);
+    font-family: cursive;
+    font-weight: bolder;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    cursor: pointer;
+}
